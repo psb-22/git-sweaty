@@ -29599,5 +29599,18 @@
     "start_date_local": "2026-11-25T12:22:35Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 4870.0,
+    "elevation_gain": 112.0,
+    "id": "21161982020",
+    "moving_time": 4162.0,
+    "name": "Loket bol\u00ed, nezb\u00fdv\u00e1 ne\u017e chodit",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-11-29T07:51:05Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
