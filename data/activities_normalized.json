@@ -29612,5 +29612,18 @@
     "start_date_local": "2026-11-29T07:51:05Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 7985.4,
+    "elevation_gain": 157.0,
+    "id": "21234438206",
+    "moving_time": 6394.0,
+    "name": "Zmrzl\u00fdm lesem k p\u0159ehrad\u011b",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-05T08:23:56Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
