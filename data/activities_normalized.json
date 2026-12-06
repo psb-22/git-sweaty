@@ -29625,5 +29625,18 @@
     "start_date_local": "2026-12-05T08:23:56Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 3479.2,
+    "elevation_gain": 61.0,
+    "id": "21246264796",
+    "moving_time": 2718.0,
+    "name": "Rann\u00ed ch\u016fze",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-06T09:06:51Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
