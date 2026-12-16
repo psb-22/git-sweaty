@@ -29742,5 +29742,31 @@
     "start_date_local": "2026-12-13T09:32:52Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 22974.3,
+    "elevation_gain": 178.0,
+    "id": "21362449926",
+    "moving_time": 2204.0,
+    "name": "ROUVY - Gata Loops | India",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-16T06:32:28Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 5460.3,
+    "elevation_gain": 6.0,
+    "id": "21362489719",
+    "moving_time": 420.0,
+    "name": "ROUVY - 7 Minute Cool-down",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-16T07:10:32Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
