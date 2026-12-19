@@ -29794,5 +29794,31 @@
     "start_date_local": "2026-12-18T12:10:05Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 46624.5,
+    "elevation_gain": 4.0,
+    "id": "21395064923",
+    "moving_time": 3726.0,
+    "name": "ROUVY - Pico del Veleta Downhill (3398m) - highest paved road in Europe",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-19T07:33:18Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 19040.0,
+    "elevation_gain": 267.0,
+    "id": "21395327890",
+    "moving_time": 2591.0,
+    "name": "ROUVY - Pangong lake | india",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-19T08:43:37Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
