@@ -29820,5 +29820,31 @@
     "start_date_local": "2026-12-19T08:43:37Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 24330.2,
+    "elevation_gain": 4.0,
+    "id": "21405736219",
+    "moving_time": 1695.0,
+    "name": "ROUVY - Death Road | Yungas | Bolivia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T07:00:41Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 15513.4,
+    "elevation_gain": 225.0,
+    "id": "21405840916",
+    "moving_time": 2018.0,
+    "name": "ROUVY - Dalai Lama road | India",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T07:29:51Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
