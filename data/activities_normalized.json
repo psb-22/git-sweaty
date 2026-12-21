@@ -29846,5 +29846,31 @@
     "start_date_local": "2026-12-20T07:29:51Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 12950.0,
+    "elevation_gain": 311.0,
+    "id": "21416558799",
+    "moving_time": 2266.0,
+    "name": "ROUVY - Gumbok Rangan | India",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-21T05:41:13Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 5459.9,
+    "elevation_gain": 6.0,
+    "id": "21416581979",
+    "moving_time": 420.0,
+    "name": "ROUVY - 7 Minute Cool-down",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-21T06:19:45Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
