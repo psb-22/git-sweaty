@@ -29872,5 +29872,18 @@
     "start_date_local": "2026-12-21T06:19:45Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 2708.2,
+    "elevation_gain": 40.0,
+    "id": "21442225721",
+    "moving_time": 2724.0,
+    "name": "S B\u00e1rou na trhy a ob\u011bdy",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-23T11:05:29Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
