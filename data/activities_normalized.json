@@ -29885,5 +29885,31 @@
     "start_date_local": "2026-12-23T11:05:29Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 16068.9,
+    "elevation_gain": 177.0,
+    "id": "21450425581",
+    "moving_time": 1698.0,
+    "name": "ROUVY - Lago di Braies | Italy",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-24T05:45:12Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 19916.3,
+    "elevation_gain": 216.0,
+    "id": "21450548678",
+    "moving_time": 2155.0,
+    "name": "ROUVY - Ruta Puerto Bertrand | Patagonia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-24T06:20:27Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
